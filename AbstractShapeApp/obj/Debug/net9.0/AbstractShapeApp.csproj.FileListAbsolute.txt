@@ -1,0 +1,14 @@
+C:\Users\asare\OneDrive\Desktop\318\AbstractShapeApp\bin\Debug\net9.0\AbstractShapeApp.exe
+C:\Users\asare\OneDrive\Desktop\318\AbstractShapeApp\bin\Debug\net9.0\AbstractShapeApp.deps.json
+C:\Users\asare\OneDrive\Desktop\318\AbstractShapeApp\bin\Debug\net9.0\AbstractShapeApp.runtimeconfig.json
+C:\Users\asare\OneDrive\Desktop\318\AbstractShapeApp\bin\Debug\net9.0\AbstractShapeApp.dll
+C:\Users\asare\OneDrive\Desktop\318\AbstractShapeApp\bin\Debug\net9.0\AbstractShapeApp.pdb
+C:\Users\asare\OneDrive\Desktop\318\AbstractShapeApp\obj\Debug\net9.0\AbstractShapeApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asare\OneDrive\Desktop\318\AbstractShapeApp\obj\Debug\net9.0\AbstractShapeApp.AssemblyInfoInputs.cache
+C:\Users\asare\OneDrive\Desktop\318\AbstractShapeApp\obj\Debug\net9.0\AbstractShapeApp.AssemblyInfo.cs
+C:\Users\asare\OneDrive\Desktop\318\AbstractShapeApp\obj\Debug\net9.0\AbstractShapeApp.csproj.CoreCompileInputs.cache
+C:\Users\asare\OneDrive\Desktop\318\AbstractShapeApp\obj\Debug\net9.0\AbstractShapeApp.dll
+C:\Users\asare\OneDrive\Desktop\318\AbstractShapeApp\obj\Debug\net9.0\refint\AbstractShapeApp.dll
+C:\Users\asare\OneDrive\Desktop\318\AbstractShapeApp\obj\Debug\net9.0\AbstractShapeApp.pdb
+C:\Users\asare\OneDrive\Desktop\318\AbstractShapeApp\obj\Debug\net9.0\AbstractShapeApp.genruntimeconfig.cache
+C:\Users\asare\OneDrive\Desktop\318\AbstractShapeApp\obj\Debug\net9.0\ref\AbstractShapeApp.dll
